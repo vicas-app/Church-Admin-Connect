@@ -1,0 +1,5 @@
+{
+  "name": "Church Admin Connect",
+  "description": "An admin dashboard for managing church activities, members, and content. Features include user management, testimonies, prayer requests, Sunday school planning with AI assistance, event calendar, and donation tracking.",
+  "requestFramePermissions": []
+}
